@@ -2,6 +2,10 @@
 name = "udp-forward"
 version = "0.4.0"
 edition = "2024"
+license = "MIT"
+description = "A lightweight UDP forwarder for Linux: forward packets to one or more destinations, optionally preserving the original sender's address"
+repository = "https://github.com/meirdev/udp-forward"
+homepage = "https://github.com/meirdev/udp-forward"
 
 [dependencies]
 anyhow = "1.0.102"
